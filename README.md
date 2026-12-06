@@ -1,5 +1,5 @@
 # Browser Gaming Pad
-**Touch Controls for Browser Games
+**Touch Controls for Browser Games**
 
 **Play keyboard-and-mouse browser games on your Android phone.** Browser Gaming Pad opens a game full
 screen and puts see-through touch controls over it: a stick to move, a stick for the camera, and
