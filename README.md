@@ -59,10 +59,32 @@ control can be moved and changed.
 2. **Install** it. The app isn't on Google Play yet, so Android asks once:
    - Tap the `.apk` file (or open it from Downloads).
    - Android says it can't install apps from this source: tap **Settings**, turn on **Allow from this source**, and go back.
-   - Tap **Install**, then **Open**. If Play Protect asks to scan it, let it.
+   - Tap **Install**. Google Play Protect may then say **"App scan recommended"** (see below). Tap **Scan app**, and it installs once the scan is done.
+   - Tap **Open**.
 3. **Play:** tap **Play** next to Small Magic, then tap the game to start. The controls take over from there.
 
 **Or from any browser:** open a game's page, tap **Share** and pick **Browser Gaming Pad**.
+
+### 🛡️ What you'll see when you install
+
+The app isn't on the Play Store yet, so Android double-checks it. That's normal for any app from outside the store.
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="images/install-1-install.jpg" alt="Android asks: Install this app? Browser Gaming Pad, with Cancel and Install" width="180"></td>
+<td align="center" width="25%"><img src="images/install-2-play-protect.jpg" alt="Google Play Protect: App scan recommended. Play Protect hasn't seen this app before. Buttons: Scan app, Don't install app" width="180"></td>
+<td align="center" width="25%"><img src="images/install-3-scan.jpg" alt="The same Play Protect screen with More details open, showing Install without scanning" width="180"></td>
+<td align="center" width="25%"><img src="images/install-4-installed.jpg" alt="Android says App installed, with Done and Open" width="180"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>1.</b> Tap <b>Install</b>.</sub></td>
+<td align="center"><sub><b>2.</b> "App scan recommended" only means Google hasn't seen this new app before. Tap <b>Scan app</b>.</sub></td>
+<td align="center"><sub><b>3.</b> <b>More details</b> also offers "Install without scanning." Scanning is the safer choice.</sub></td>
+<td align="center"><sub><b>4.</b> Installed. Tap <b>Open</b> and play.</sub></td>
+</tr>
+</table>
+
+<sub>About the "Source code (zip)" files on the download page: GitHub adds those to every release by itself. They hold this page (the README and its pictures), not the app.</sub>
 
 <p align="center">
   <img src="images/home.jpg" alt="The app's Home screen: a box for a game's web address, a Play button, the Your games list with Small Magic, and Settings" width="280"><br>
