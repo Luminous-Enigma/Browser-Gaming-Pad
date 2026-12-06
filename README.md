@@ -21,7 +21,12 @@
 
 **[Small Magic](https://smallmagic.gg/) is incredible.** A painted meadow where every building comes apart stone by stone, a Cleave that slices a tower clean in two, and Hyperion, a sun that walks. And every bit of that world is drawn by code. It's one of the most beautiful games you can play in a browser, and it's free.
 
-It's made by **[blendi](https://patch.gg/blendi)**, and all the credit for the game is his. Browser Gaming Pad is a fan-made app by Luminous Enigma, **not connected to blendi or Patch in any way**. We just wanted phone players to get to feel it too. If you love it, play it on [Patch](https://patch.gg/games/blendi/small-magic) and tell him how good it is.
+It's made by **[blendi](https://patch.gg/blendi)**, and all the credit for the game is his. Browser Gaming Pad is a fan-made app by Luminous Enigma, **not connected to blendi or Patch in any way**.
+
+> *"This was created because I loved how Small Magic looked. It looks like so much fun, and I wanted to play it on my smartphone. Now all of us can enjoy the amazing game that it is on mobile."*
+> <br>— Luminous Enigma
+
+If you love it, play it on [Patch](https://patch.gg/games/blendi/small-magic) and tell him how good it is.
 
 ---
 
