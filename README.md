@@ -23,7 +23,7 @@ Browser Gaming Pad opens a game full screen and lays **see-through touch control
 a stick to move, a stick for the camera, and buttons for every key and mouse button the game needs.
 
 First up: [**Small Magic**](https://smallmagic.gg/) by blendi, set up and ready to play.
-Move, camera, Cast (tap or hold), Ward, Jump, Dash, Q, E, F, the spellbook and Spell − / Spell +,
+Move, camera, Cast (tap or hold), Ward, Jump, Dash, Q, E, F, the spellbook, and Spell − / Spell + to step through your spells,
 with the Shrine's choices popping up when the game asks.
 
 Any other keyboard-and-mouse browser game opens with a plain layout you can shape, and every
@@ -31,7 +31,7 @@ control can be moved and changed.
 
 <p align="center">
   <img src="images/playing.jpg" alt="Small Magic on a phone, with the see-through pad on the left and Cast, Ward, Dash, Jump and spell buttons on the right"><br>
-  <sub><i>Small Magic on a phone. Move with the pad on the left, cast and dodge with your right thumb, switch spells with Spell − and Spell +.</i></sub>
+  <sub><i>Small Magic on a phone. Move with the pad on the left, cast and dodge with your right thumb. Spell − and Spell + (upper left) step back and forth through the spells on your bar, picking the one Cast will throw.</i></sub>
 </p>
 
 > **🌐 The goal: any browser game, on any phone.**
@@ -85,7 +85,7 @@ control can be moved and changed.
 </p>
 
 ### 🧙 Small Magic, ready to play
-- A layout built for its spells, with Spell − and Spell + side by side
+- A layout built for its spells. **Spell − and Spell +** step back and forth through the spells on your bar (1 to 9) to pick the one you cast
 - Starts on **Smoothest** graphics, about 6 fps faster on a phone than the game's own Low
 - **Hand casting works:** the app asks before a game uses your camera, then Android asks once. Camera only, never the microphone, and nothing is kept or sent.
 
