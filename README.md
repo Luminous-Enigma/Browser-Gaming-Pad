@@ -5,7 +5,7 @@
 screen and puts see-through touch controls over it: a stick to move, a stick for the camera, and
 buttons for every key and mouse button the game needs.
 
-The first game set up for it is **[Small Magic](https://patch.gg/games/blendi/small-magic)** by blendi:
+The first game set up for it is **[Small Magic](https://smallmagic.gg/)** by blendi:
 move, camera, Cast (tap or hold), Ward, Jump, Dash, Q, E, F, the spellbook and Spell − / Spell +, with
 the Shrine's choices popping up when it asks. Other games work with the plain keyboard-and-mouse
 layout, and you can move and change every control.
