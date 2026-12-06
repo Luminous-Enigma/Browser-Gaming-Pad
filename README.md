@@ -6,7 +6,8 @@
 
 **Play keyboard-and-mouse browser games on your Android phone.**
 
-<!-- shot: launch banner -->
+<img src="images/launch-banner.jpg" alt="The launch screen: a neon blue gamepad and the words Browser Gaming Pad, touch controls for browser games" width="240"><br>
+<sub><i>The app greets you for two seconds, then you're in.</i></sub>
 
 ### [⬇️ Download the latest version](https://github.com/Luminous-Enigma/Browser-Gaming-Pad/releases/latest)
 
@@ -28,7 +29,10 @@ with the Shrine's choices popping up when the game asks.
 Any other keyboard-and-mouse browser game opens with a plain layout you can shape, and every
 control can be moved and changed.
 
-<!-- shot: Small Magic with the controls on top -->
+<p align="center">
+  <img src="images/playing.jpg" alt="Small Magic on a phone, with the see-through pad on the left and Cast, Ward, Dash, Jump and spell buttons on the right"><br>
+  <sub><i>Small Magic on a phone. Move with the pad on the left, cast and dodge with your right thumb, switch spells with Spell − and Spell +.</i></sub>
+</p>
 
 > **🌐 The goal: any browser game, on any phone.**
 > Browser Gaming Pad is meant to work with every mobile browser. Open the game in the app, or
@@ -47,7 +51,10 @@ control can be moved and changed.
 
 **Or from any browser:** open a game's page, tap **Share** and pick **Browser Gaming Pad**.
 
-<!-- shot: the browser's Share menu with Browser Gaming Pad -->
+<p align="center">
+  <img src="images/home.jpg" alt="The app's Home screen: a box for a game's web address, a Play button, the Your games list with Small Magic, and Settings" width="280"><br>
+  <sub><i>Home: paste a game's address and tap Play, or tap Play next to a saved game. Settings and Theme sit below.</i></sub>
+</p>
 
 <sub>Landscape is best. The **Menu** button (or Back) pauses the game and opens the app's menu.</sub>
 
@@ -67,12 +74,21 @@ control can be moved and changed.
 - **Menu mode:** in a game's own menus the controls become OK, Back and the D-pad, and change back when you play
 - **Buzz on press**, which can be turned off
 
+<p align="center">
+  <img src="images/menu-drag-to-look.jpg" alt="The game's menu, showing Drag the screen to look (Off, Right half, Anywhere), Tap empty screen to cast, and Hold a button and slide to move the camera"><br>
+  <sub><i>Tap Menu while playing. Choose where dragging turns the camera, whether a tap casts, and whether a held button can steer the camera too.</i></sub>
+</p>
+
+<p align="center">
+  <img src="images/menu-moving.jpg" alt="The game's menu, showing Moving with D-pad or Joystick, and the Camera stick speed slider"><br>
+  <sub><i>Pick a D-pad or a joystick for moving, and set how fast the camera stick turns.</i></sub>
+</p>
+
 ### 🧙 Small Magic, ready to play
 - A layout built for its spells, with Spell − and Spell + side by side
 - Starts on **Smoothest** graphics, about 6 fps faster on a phone than the game's own Low
 - **Hand casting works:** the app asks before a game uses your camera, then Android asks once. Camera only, never the microphone, and nothing is kept or sent.
 
-<!-- shot: the "Use the camera?" prompt -->
 
 ### 🎨 Make it yours
 - **Move any control:** hold it, drag it, snap to a grid, or reset it
@@ -80,13 +96,22 @@ control can be moved and changed.
 - **See-through level**, for landscape and portrait
 - **Every game keeps its own layout.** Share a layout as text, or paste one in (an AI can draft one for you)
 
+<p align="center">
+  <img src="images/menu-layout.jpg" alt="The game's menu, showing Theme and Layout: Move controls, Edit layout, Share layout, Paste a layout, and Start again from the ready-made one"><br>
+  <sub><i>Move controls drags any button where your thumbs like it. Edit layout adds, removes and renames them. Start again puts the ready-made layout back.</i></sub>
+</p>
+
+<p align="center">
+  <img src="images/menu-see-through.jpg" alt="The game's menu, showing Drag speed, the Controls see-through slider, and Show the menu controls while the game's menus are open"><br>
+  <sub><i>Make the controls more or less see-through, and choose whether the menu controls (Enter, Back) show while the game's menus are open.</i></sub>
+</p>
+
 ### ⚡ Play smoother
 - **Game graphics** for Small Magic: grass, leaves, shadows and edge smoothing, with ready-made Smooth and Smoothest
 - **Resolution** (Full, Balanced, Fast) and a **30/60 fps cap** for smoother play and a cooler phone
 - **Frame meter**, plus a **performance log** of frames, dips and phone heat that you can save and share
 - **Fill the screen:** the game covers the whole page, hiding the site around it
 
-<!-- shot: the game's menu -->
 
 ### ✨ The app
 - **Soul Mark Themes:** Solid Tones, Gradients, Neon and Glass, each with signature looks and your own colors. It starts on *Gaming Pad Blue*.
@@ -94,7 +119,6 @@ control can be moved and changed.
 - **Report a problem** from inside the app
 - **No account, no ads, no tracking**
 
-<!-- shot: the Theme page -->
 
 ---
 
@@ -114,7 +138,6 @@ opens with the report filled in, and nothing is sent until you tap Send.
 
 Or write to **lecreative.work@gmail.com**.
 
-<!-- shot: Report a problem -->
 
 ## 🔒 Privacy
 
