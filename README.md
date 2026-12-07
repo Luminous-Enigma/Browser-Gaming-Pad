@@ -149,11 +149,34 @@ The app isn't on the Play Store yet, so Android double-checks it. That's normal 
 
 
 ### ✨ The app
-- **Soul Mark Themes:** Solid Tones, Gradients, Neon and Glass, each with signature looks and your own colors. It starts on *Gaming Pad Blue*.
+- **Soul Mark Themes:** make the app look like yours (below). It starts on *Gaming Pad Blue*.
 - **Updates in one tap:** *Settings › Updates* checks this page. No account or token needed, and your layouts stay.
 - **Report a problem** from inside the app
 - **No account, no ads, no tracking**
 
+
+---
+
+## 🌈 Soul Mark Themes: make it your own
+
+Most apps give you black, white or dark blue. **Soul Mark Themes puts every color back in your hands.** Your controller, your colors, your vibe: a mark all your own.
+
+Open **Theme** on the Home screen and pick a family:
+
+- **Solid Tones:** one calm color behind everything, with an accent for buttons and links.
+- **Gradients:** two or three colors fading down the page, or glowing out from the middle.
+- **Neon:** near-black pages with glowing outlines and a blueprint grid, like a heads-up display. *Gaming Pad Blue*, the app's own look, is one of them.
+- **Glass:** clear or charcoal glass over a picture, with frost, see-through level and a smoky tint. Use one of the ready-made pictures, or **your own photo**. It stays on your phone.
+
+Then make it yours:
+
+- **Start from a signature look**, then change any color with the color wheel.
+- **Never lose your words:** the readability guard keeps every text easy to read (WCAG AA), however bold your colors get. Turn it off to use your colors exactly as you pick them.
+- **Share your look:** every theme has a short code (SM1 to SM4). Send it to a friend, and they paste it into any app with Soul Mark Themes to get the very same look.
+
+**[👀 See every Soul Mark look in pictures](https://github.com/Luminous-Enigma/Soul-Mark-Themes#see-them)**: Solid Tones, Gradients, Neon and Glass, each in its signature looks.
+
+Soul Mark Themes is free and open, made by Luminous Enigma for any app. Developers can bring it to their own apps from the [same page](https://github.com/Luminous-Enigma/Soul-Mark-Themes).
 
 ---
 
