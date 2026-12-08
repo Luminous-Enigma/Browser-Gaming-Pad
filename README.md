@@ -35,7 +35,7 @@ If you love it, play it on [Patch](https://patch.gg/games/blendi/small-magic) an
 Browser Gaming Pad opens a game full screen and lays **see-through touch controls** over it:
 a stick to move, a stick for the camera, and buttons for every key and mouse button the game needs.
 
-First up: [**Small Magic**](https://smallmagic.gg/) by blendi, set up and ready to play.
+First up: [**Small Magic**](https://smallmagic.gg/) by blendi, co-creator of Patch.gg (Small Magic's home platform where it was created. Patch.gg is a place where anyone can go to create a game.) set up and ready to play.
 Move, camera, Cast (tap or hold), Ward, Jump, Dash, Q, E, F, the spellbook, and Spell − / Spell + to step through your spells,
 with the Shrine's choices popping up when the game asks.
 
