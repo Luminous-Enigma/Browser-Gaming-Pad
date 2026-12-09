@@ -20,7 +20,7 @@
 
 ---
 
-## 💛 Thank you, blendi
+## 💛 Thank you to blendi for this game which inspired the app
 
 **[Small Magic](https://smallmagic.gg/) is incredible.** A painted meadow where every building comes apart stone by stone, a Cleave that slices a tower clean in two, and Hyperion, a sun that walks. And every bit of that world is drawn by code. It's one of the most beautiful games you can play in a browser, and it's free.
 
