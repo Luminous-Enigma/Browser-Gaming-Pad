@@ -33,7 +33,7 @@ If you love it, play it on [Patch](https://patch.gg/games/blendi/small-magic) an
 ## What it is
 
 Browser Gaming Pad opens a game full screen and lays **see-through touch controls** over it:
-a stick to move, a stick for the camera, and buttons for every key and mouse button the game needs.
+a pad to move, a drag of your thumb to aim, and buttons for every key and mouse button the game needs.
 
 First up: [**Small Magic**](https://smallmagic.gg/) by blendi, co-creator of Patch.gg (Small Magic's home platform where it was created. Patch.gg is a place where anyone can go to create a game.) set up and ready to play.
 Move, camera, Cast (tap or hold), Ward, Jump, Dash, Q, E, F, the spellbook, and Spell − / Spell + to step through your spells,
@@ -86,10 +86,18 @@ The app isn't on the Play Store yet, so Android double-checks it. That's normal 
 
 <sub>About the "Source code (zip)" files on the download page: GitHub adds those to every release by itself. They hold this page (the README and its pictures), not the app.</sub>
 
-<p align="center">
-  <img src="images/home.jpg" alt="The app's Home screen: a box for a game's web address, a Play button, the Your games list with Small Magic, and Settings" width="280"><br>
-  <sub><i>Home: paste a game's address and tap Play, or tap Play next to a saved game. Settings and Theme sit below.</i></sub>
-</p>
+<table>
+<tr>
+<td align="center" width="33%"><img src="images/app-home.jpg" alt="Home: Add a browser game with a link box and Play, Your games with Small Magic and Small Magic: Eclipse, then Settings, Theme, About this app and Report a problem" width="240"></td>
+<td align="center" width="33%"><img src="images/app-settings.jpg" alt="Settings, grouped: Your hands (Thumb map, Buzz), This phone, Updates, AI and agents, and Help" width="240"></td>
+<td align="center" width="33%"><img src="images/app-about.jpg" alt="About this app: what it's for, who made it, free always, and links to the download page, the open source license and contact" width="240"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>Home.</b> Paste a game's link and tap <b>Play</b>, or play a saved game.</sub></td>
+<td align="center"><sub><b>Settings.</b> Your hands, this phone, updates, AI and help, in one place.</sub></td>
+<td align="center"><sub><b>About this app.</b> Who made it, and that it's free, always.</sub></td>
+</tr>
+</table>
 
 <sub>Landscape is best. The **Menu** button (or Back) pauses the game and opens the app's menu.</sub>
 
@@ -127,9 +135,10 @@ Before your first game, the app learns where your thumbs sit. It takes about thi
 ### 🕹️ Controls
 - **See-through touch controls**, full screen over the game
 - **Move** with a joystick or a D-pad (WASD, or the keys a layout sets)
-- **Camera stick** with its own speed, invert-Y, and a Steady mode that turns at one even speed
-- **Drag to look:** slide on any empty spot to turn the camera, like mobile Minecraft
-- **Two thumbs:** look with one while the other holds a button
+- **Drag to aim:** slide on empty screen (the right half, or anywhere) to turn the camera, like mobile Minecraft
+- **Slide a held button to aim,** so you can fire and turn with one thumb
+- **One Camera speed** for every way you aim, and invert up and down
+- **Two thumbs:** aim with one while the other holds a button
 - **Tap to cast** *(optional)*: a quick tap on empty screen counts as a click
 - **Buttons** for any key, either mouse button and the mouse wheel; tap or hold
 - **Pop-up buttons** that appear only when the game asks for them (Small Magic's "1 Slow · 2 Fast")
@@ -137,13 +146,13 @@ Before your first game, the app learns where your thumbs sit. It takes about thi
 - **Buzz on press**, which can be turned off
 
 <p align="center">
-  <img src="images/menu-drag-to-look.jpg" alt="The game's menu, showing Drag the screen to look (Off, Right half, Anywhere), Tap empty screen to cast, and Hold a button and slide to move the camera"><br>
-  <sub><i>Tap Menu while playing. Choose where dragging turns the camera, whether a tap casts, and whether a held button can steer the camera too.</i></sub>
+  <img src="images/menu-controls.jpg" alt="The game's menu as a sidebar: Back to the game at the top, then Controls, Camera, Screen and graphics, Theme and About these controls, with Reload, Leave and Report at the bottom. The Controls page shows Thumb fit or Mine, Move controls, Edit layout, Fit to my thumbs, Moving and See-through"><br>
+  <sub><i>Tap <b>Menu</b> (top right) while playing. The menu is a sidebar of pages: <b>Controls</b> holds your layout, the D-pad or joystick, and how see-through the controls are.</i></sub>
 </p>
 
 <p align="center">
-  <img src="images/menu-moving.jpg" alt="The game's menu, showing Moving with D-pad or Joystick, and the Camera stick speed slider"><br>
-  <sub><i>Pick a D-pad or a joystick for moving, and set how fast the camera stick turns.</i></sub>
+  <img src="images/menu-camera.jpg" alt="The Camera page: Drag the screen to aim (Right half or Anywhere), Hold a button and slide to aim, Tap empty screen to cast, then one Camera speed slider and Invert up and down"><br>
+  <sub><i><b>Camera</b>: choose where dragging aims, whether a held button aims too, and one speed for all of it.</i></sub>
 </p>
 
 ### 🧙 Small Magic, ready to play
@@ -159,14 +168,20 @@ Before your first game, the app learns where your thumbs sit. It takes about thi
 - **Every game keeps its own layout.** Share a layout as text, or paste one in (an AI can draft one for you)
 
 <p align="center">
-  <img src="images/menu-layout.jpg" alt="The game's menu, showing Theme and Layout: Move controls, Edit layout, Share layout, Paste a layout, and Start again from the ready-made one"><br>
-  <sub><i>Move controls drags any button where your thumbs like it. Edit layout adds, removes and renames them. Start again puts the ready-made layout back.</i></sub>
+  <img src="images/edit-layout.jpg" alt="Edit layout over a game: a slim bar at the top with Thumb map, Snap to thumb curves, Add a button, a question mark and Done, and Menu in the top-right corner"><br>
+  <sub><i><b>Edit layout</b> keeps out of the way: one slim bar, and the whole game to arrange your controls on.</i></sub>
 </p>
 
-<p align="center">
-  <img src="images/menu-see-through.jpg" alt="The game's menu, showing Drag speed, the Controls see-through slider, and Show the menu controls while the game's menus are open"><br>
-  <sub><i>Make the controls more or less see-through, and choose whether the menu controls (Enter, Back) show while the game's menus are open.</i></sub>
-</p>
+<table>
+<tr>
+<td align="center" width="50%"><img src="images/edit-layout-panel-left.jpg" alt="Q Blast, on the right, is tapped: its settings open in a see-through panel on the left: name, Presses Key, Mouse, Wheel or More, Aim while held, Size and Shows"></td>
+<td align="center" width="50%"><img src="images/edit-layout-panel-right.jpg" alt="WASD, on the left, is tapped: its settings open in a panel on the right instead, so the pad stays in view"></td>
+</tr>
+<tr>
+<td align="center"><sub>Tap a control and its settings open in a see-through panel, on the side with fewer controls.</sub></td>
+<td align="center"><sub>Tap one the panel would cover, and the panel moves to the other side.</sub></td>
+</tr>
+</table>
 
 ### ⚡ Play smoother
 - **Game graphics** for Small Magic: grass, leaves, shadows and edge smoothing, with ready-made Smooth and Smoothest
