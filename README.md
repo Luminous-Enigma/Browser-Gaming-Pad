@@ -95,6 +95,33 @@ The app isn't on the Play Store yet, so Android double-checks it. That's normal 
 
 ---
 
+## 🖐🏾 Map your thumbs, once
+
+Before your first game, the app learns where your thumbs sit. It takes about thirty seconds, and every game's controls fit your hands from then on.
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="images/thumb-map-1-start.jpg" alt="The Map your thumbs card: a picture of a phone held sideways with two curves per thumb, the steps, and a Start button"></td>
+<td align="center" width="50%"><img src="images/thumb-map-2-tap.jpg" alt="Step 1 of 2, the ready curve: glowing dots where each thumb tapped, sweeping up and back down each side, with Undo, Clear and Next: reach curve"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>1 · Start.</b> Hold your phone sideways, the way you play, and tap <b>Start</b>.</sub></td>
+<td align="center"><sub><b>2 · Ready curve.</b> Bend your thumbs, tips down. Tap 3 times where each rests, then keep tapping as you sweep up and back down.</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="images/thumb-map-3-reach.jpg" alt="Step 2 of 2, the reach curve: rings further in from the screen's edges, beside the faded ready dots, with Undo, Clear, Skip and Done"></td>
+<td align="center"><img src="images/thumb-map-4-fitted.jpg" alt="Edit layout over a game: the thumb map shows faintly behind the controls, the move pad between the left curves and Cast, Jump and the spells along the right ones"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>3 · Reach curve.</b> Straighten your thumbs and reach out, then sweep again. Tap <b>Done</b> (or <b>Skip</b>).</sub></td>
+<td align="center"><sub><b>4 · Play.</b> Main buttons sit where your thumb rests, the rest along your reach, and the move pad fills the space between. In <b>Edit layout</b> your map shows faintly behind the controls.</sub></td>
+</tr>
+</table>
+
+<sub>Map again any time from <b>Settings › Thumb map</b>. Your own arrangements (<i>Mine</i>) stay as you made them.</sub>
+
+---
+
 ## What's inside
 
 ### 🕹️ Controls
