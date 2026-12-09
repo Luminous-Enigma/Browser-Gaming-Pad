@@ -1,10 +1,18 @@
+<p align="center">
+  <img src="images/readme-hero.jpg" alt="Browser Gaming Pad: touch controls for browser games. A sunny painted meadow with red poppies, a row of nine spell medals, and the app's see-through controls: the move pad, Cast, Dash, Ward and Jump" width="100%">
+</p>
+
 <div align="center">
 
-# 🎮 Browser Gaming Pad
+<a href="https://github.com/Luminous-Enigma/Browser-Gaming-Pad/releases/latest"><img src="https://img.shields.io/github/v/release/Luminous-Enigma/Browser-Gaming-Pad?style=for-the-badge&label=latest&color=6fae3f" alt="Latest version"></a>
+<img src="https://img.shields.io/badge/price-free_forever-e2352b?style=for-the-badge" alt="Free forever">
+<img src="https://img.shields.io/badge/android-10_or_newer-7f95dd?style=for-the-badge&logo=android&logoColor=white" alt="Android 10 or newer">
 
-### Touch controls for browser games
+### [⬇️ Download the latest version](https://github.com/Luminous-Enigma/Browser-Gaming-Pad/releases/latest)
 
-**Play keyboard-and-mouse browser games on your Android phone.**
+<sub>Free · No account, no ads, no tracking</sub>
+
+<br>
 
 <img src="images/launch-synthwave.jpg" alt="The launch screen on the Synthwave gradient, purple to deep red: an orange neon gamepad and an orange Browser Gaming Pad" width="170">&nbsp;
 <img src="images/launch-banner.jpg" alt="The launch screen in Neon: a neon blue gamepad and the words Browser Gaming Pad, touch controls for browser games" width="170">&nbsp;
@@ -12,13 +20,9 @@
 <img src="images/launch-sunrise.jpg" alt="The launch screen on frosted Glass over Sunrise, a warm sky with green hills, with a yellow neon gamepad and title" width="170"><br>
 <sub><i>The app greets you for two seconds, then you're in. Here in four looks: Synthwave, Neon, Shore and Sunrise.</i></sub>
 
-### [⬇️ Download the latest version](https://github.com/Luminous-Enigma/Browser-Gaming-Pad/releases/latest)
-
-<sub>Free · Android 10 or newer · No account, no ads, no tracking</sub>
-
 </div>
 
----
+<p align="center"><img src="images/readme-divider.png" alt="" width="100%"></p>
 
 ## 💛 Thank you to blendi for this game which inspired the app
 
@@ -31,7 +35,7 @@ It's made by **[blendi](https://patch.gg/blendi)**, and all the credit for the g
 
 If you love it, play it on [Patch](https://patch.gg/games/blendi/small-magic) and tell him how good it is.
 
----
+<p align="center"><img src="images/readme-divider.png" alt="" width="100%"></p>
 
 ## What it is
 
@@ -50,11 +54,12 @@ control can be moved and changed.
   <sub><i>Small Magic on a phone. Move with the pad on the left, cast and dodge with your right thumb. Spell − and Spell + (upper left) step back and forth through the spells on your bar, picking the one Cast will throw.</i></sub>
 </p>
 
+> [!NOTE]
 > **🌐 The goal: any browser game, on any phone.**
 > Browser Gaming Pad is meant to work with every mobile browser. Open the game in the app, or
 > share it to the app from Chrome, Samsung Internet, Firefox, Edge, Brave, Opera or any other.
 
----
+<p align="center"><img src="images/readme-divider.png" alt="" width="100%"></p>
 
 ## Get started
 
@@ -104,7 +109,7 @@ The app isn't on the Play Store yet, so Android double-checks it. That's normal 
 
 <sub>Landscape is best. The **Menu** button (or Back) pauses the game and opens the app's menu.</sub>
 
----
+<p align="center"><img src="images/readme-divider.png" alt="" width="100%"></p>
 
 ## 🖐🏾 Map your thumbs, once
 
@@ -131,7 +136,7 @@ Before your first game, the app learns where your thumbs sit. It takes about thi
 
 <sub>Map again any time from <b>Settings › Thumb map</b>. Your own arrangements (<i>Mine</i>) stay as you made them.</sub>
 
----
+<p align="center"><img src="images/readme-divider.png" alt="" width="100%"></p>
 
 ## What's inside
 
@@ -200,7 +205,7 @@ Before your first game, the app learns where your thumbs sit. It takes about thi
 - **No account, no ads, no tracking**
 
 
----
+<p align="center"><img src="images/readme-divider.png" alt="" width="100%"></p>
 
 ## 🌈 Soul Mark Themes: make it your own
 
@@ -223,16 +228,17 @@ Then make it yours:
 
 Soul Mark Themes is free and open, made by Luminous Enigma for any app. Developers can bring it to their own apps from the [same page](https://github.com/Luminous-Enigma/Soul-Mark-Themes).
 
----
+<p align="center"><img src="images/readme-divider.png" alt="" width="100%"></p>
 
 ## ⚠️ Heads-up
 
-These are computer games, and their graphics weren't made for phones, so you may see some lag,
-especially in big, busy moments. The graphics and resolution settings help.
+> [!WARNING]
+> These are computer games, and their graphics weren't made for phones, so you may see some lag,
+> especially in big, busy moments. The graphics and resolution settings help.
 
 Nevertheless, here you go. **Enjoy :D**
 
----
+<p align="center"><img src="images/readme-divider.png" alt="" width="100%"></p>
 
 ## 💬 Problems or ideas?
 
@@ -247,7 +253,7 @@ Or write to **lecreative.work@gmail.com**.
 No account, no ads and no tracking. The app talks only to the games you open and to GitHub (for
 updates). A report goes only when you send it from your own email app.
 
----
+<p align="center"><img src="images/readme-divider.png" alt="" width="100%"></p>
 
 <div align="center">
 <sub>Browser Gaming Pad is made by Luminous Enigma. It is a fan-made app, not connected to blendi, Patch or any game it plays. Small Magic © blendi.<br>
