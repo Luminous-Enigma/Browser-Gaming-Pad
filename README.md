@@ -6,8 +6,12 @@
 
 **Play keyboard-and-mouse browser games on your Android phone.**
 
-<img src="images/launch-banner.jpg" alt="The launch screen: a neon blue gamepad and the words Browser Gaming Pad, touch controls for browser games" width="240"><br>
-<sub><i>The app greets you for two seconds, then you're in.</i></sub>
+<img src="images/launch-synthwave.jpg" alt="The launch screen on the Synthwave gradient, purple to deep red: an orange neon gamepad and an orange Browser Gaming Pad" width="170">&nbsp;
+<img src="images/launch-banner.jpg" alt="The launch screen in Neon: a neon blue gamepad and the words Browser Gaming Pad, touch controls for browser games" width="170">&nbsp;
+<img src="images/launch-shore.jpg" alt="The launch screen on frosted Glass over Shore, a pale sky and sand, with the blue neon gamepad and title" width="170">&nbsp;
+<img src="images/launch-sunrise.jpg" alt="The launch screen on frosted Glass over Sunrise, a warm sky with green hills, with a yellow neon gamepad and title" width="170"><br>
+<sub><i>The app greets you for two seconds, then you're in. Here in four looks: Synthwave, Neon, Shore and Sunrise.</i></sub><br>
+<sub>Neon is from a phone. The others are drawn from the app; their orange and yellow signs are a preview, not in the app yet.</sub>
 
 ### [⬇️ Download the latest version](https://github.com/Luminous-Enigma/Browser-Gaming-Pad/releases/latest)
 
