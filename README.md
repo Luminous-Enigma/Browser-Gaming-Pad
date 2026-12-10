@@ -256,6 +256,6 @@ updates). A report goes only when you send it from your own email app.
 <p align="center"><img src="images/readme-divider.png" alt="" width="100%"></p>
 
 <div align="center">
-<sub>Browser Gaming Pad is made by Luminous Enigma. It is a fan-made app, not connected to blendi, Patch or any game it plays. Small Magic © blendi.<br>
+<sub>Browser Gaming Pad is made by Luminous Enigma. Its creation was inspired by Small Magic, however, it is not connected to blendi, Patch or any game it plays. Small Magic © blendi.<br>
 © 2026 Luminous Enigma</sub>
 </div>
