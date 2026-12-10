@@ -176,7 +176,7 @@ Before your first game, the app learns where your thumbs sit. It takes about thi
 - **Every game keeps its own layout.** Share a layout as text, or paste one in (an AI can draft one for you)
 
 <p align="center">
-  <img src="images/edit-layout.jpg" alt="Edit layout over a game: a slim bar at the top with Thumb map, Snap to thumb curves, Add a button, a question mark and Done, and Menu in the top-right corner"><br>
+  <img src="images/edit-layout.jpg" alt="Edit layout on a royal blue page of star tetrahedrons: a slim bar at the top with Thumb map, Snap to thumb curves, Add a button, a question mark and Done, and Menu in the top-right corner"><br>
   <sub><i><b>Edit layout</b> keeps out of the way: one slim bar, and the whole game to arrange your controls on.</i></sub>
 </p>
 
