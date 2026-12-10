@@ -126,7 +126,7 @@ Before your first game, the app learns where your thumbs sit. It takes about thi
 </tr>
 <tr>
 <td align="center"><img src="images/thumb-map-3-reach.jpg" alt="Step 2 of 2, the reach curve: rings further in from the screen's edges, beside the faded ready dots, with Undo, Clear, Skip and Done"></td>
-<td align="center"><img src="images/thumb-map-4-fitted.jpg" alt="Edit layout: the thumb map shows faintly behind the controls on a royal blue page, the move pad between the left curves and Cast, Jump and the spells along the right ones"></td>
+<td align="center"><img src="images/thumb-map-4-fitted.jpg" alt="Edit layout: the thumb map shows faintly behind the controls on a royal blue page of star tetrahedrons, the move pad between the left curves and Cast, Jump and the spells along the right ones"></td>
 </tr>
 <tr>
 <td align="center"><sub><b>3 · Reach curve.</b> Straighten your thumbs and reach out, then sweep again. Tap <b>Done</b> (or <b>Skip</b>).</sub></td>
