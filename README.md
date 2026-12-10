@@ -207,7 +207,7 @@ Before your first game, the app learns where your thumbs sit. It takes about thi
 
 <p align="center"><img src="images/readme-divider.png" alt="" width="100%"></p>
 
-## 🌈 Soul Mark Themes: make it your own
+## 🎨 Soul Mark Themes: make it your own 🎨
 
 Most apps give you black, white or dark blue. **Soul Mark Themes puts every color back in your hands.** Your controller, your colors, your vibe: a mark all your own.
 
