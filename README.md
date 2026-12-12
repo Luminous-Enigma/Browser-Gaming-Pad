@@ -5,7 +5,7 @@
 <div align="center">
 
 <a href="https://github.com/Luminous-Enigma/Browser-Gaming-Pad/releases/latest"><img src="https://img.shields.io/github/v/release/Luminous-Enigma/Browser-Gaming-Pad?style=for-the-badge&label=latest&color=6fae3f" alt="Latest version"></a>
-<img src="https://img.shields.io/badge/price-free_forever-e2352b?style=for-the-badge" alt="Free forever">
+<img src="https://img.shields.io/badge/price-free-e2352b?style=for-the-badge" alt="Free">
 <img src="https://img.shields.io/badge/android-10_or_newer-7f95dd?style=for-the-badge&logo=android&logoColor=white" alt="Android 10 or newer">
 
 ### [⬇️ Download the latest version](https://github.com/Luminous-Enigma/Browser-Gaming-Pad/releases/latest)
