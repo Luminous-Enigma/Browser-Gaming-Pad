@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/readme-hero.jpg" alt="Browser Gaming Pad: touch controls for browser games. A sunny painted meadow with red poppies, a row of nine spell medals, and the app's see-through controls: the move pad, Cast, Dash, Ward and Jump" width="100%">
+  <img src="images/readme-hero.jpg" alt="Browser Gaming Pad: touch controls for browser games. An ancient stone site in a meadow of red poppies: a round rune-ringed portal standing on two stone supports, glowing blue runes on the pillars beside it, a row of nine spell medals, and the app's see-through controls: the move pad, Cast, Dash, Ward and Jump" width="100%">
 </p>
 
 <div align="center">
@@ -257,5 +257,6 @@ updates). A report goes only when you send it from your own email app.
 
 <div align="center">
 <sub>Browser Gaming Pad is made by Luminous Enigma. Its creation was inspired by Small Magic, however, it is not connected to blendi, Patch or any game it plays. Small Magic © blendi.<br>
+Banner made in Blender with free CC0 scans from Poly Haven: Leafy Grass and Old Stone Wall (Charlotte Baglioni), Stony Dirt Path (eye-candy.xyz), Rock Face (Greg Zaal and Dario Barresi), Grass Medium 02 and Tree Small 02 (Rico Cilliers), Island Tree 01 (Rob Tuytel and Rico Cilliers).<br>
 © 2026 Luminous Enigma</sub>
 </div>
