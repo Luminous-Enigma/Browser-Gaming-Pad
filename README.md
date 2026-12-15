@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/readme-hero.jpg" alt="Browser Gaming Pad: touch controls for browser games. An ancient stone site in a meadow of red poppies: a round rune-ringed portal standing on two stone supports, glowing blue runes on the pillars beside it, a row of nine spell medals, and the app's see-through controls: the move pad, Cast, Dash, Ward and Jump" width="100%">
+  <img src="images/readme-hero.jpg" alt="Browser Gaming Pad: touch controls for browser games. An ancient stone site in a meadow of red poppies: a ring of gray stones with royal blue runes standing on two stone supports, its portal a window into deep space (stars, a violet nebula and a glowing horizon over clouds) ringed by swirling streaks of light that cast a blue glow on the stones, glowing blue runes on the pillars beside it, a row of nine spell medals, and the app's see-through controls: the move pad, Cast, Dash, Ward and Jump" width="100%">
 </p>
 
 <div align="center">
